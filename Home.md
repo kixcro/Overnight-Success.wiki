@@ -32,8 +32,7 @@ Erwin: I apologize for Levi's behaviour today. Please understand that emotions a
 Despite his efforts, the press conference ended on a sour note, leaving Erwin to ponder the potential fallout of Levi's outburst.
 
 Erwin: (I just hope that the reputation of the club won't be tarnished by Levi's behaviour today. We need to handle this delicately to avoid any lasting damage.)
-.
-.
+
 While walking towards his room, Levi’s footsteps heavy with frustration are echoing in the corridor. As he walked, lost in his thoughts, he stumbled upon Petra, the club's PR manager, who could immediately sense that something was amiss.
 
 Petra: Levi, is everything alright? Did something happen during the press conference?
@@ -47,10 +46,7 @@ Petra sighed inwardly, accustomed to Levi's brusque demeanour but still concerne
 Petra: (It's not the first time he's acted like this. I just hope his temper doesn't tarnish the reputation of the club one day. He has brought us so much success, but he could also be our downfall if he doesn't learn to control himself.)
 
 With a heavy heart, Petra watched Levi disappear into his room, knowing that managing his volatile personality would be crucial to protecting the club's image and legacy.
-.
-.
-.
-.
+
 Meanwhile,
 As the reporters and crowd slowly started to disperse, only a handful remained, still firing questions at Erwin, who answered them patiently before urging them to leave.
 You lingered at the back, your disappointment palpable as you watched Erwin and the other players leave without giving you the chance to ask your question. With a resigned sigh, you made your way to your car, the weight of missed opportunity heavy on your shoulders.
