@@ -5,14 +5,18 @@ As Erwin Smith, team’s coach, fielded questions from the reporters, he answere
 Then, the atmosphere shifted as one reporter, bold and unrelenting, dared to question Levi's form.
 
 Reporter 2: Levi, do you think your form is dropping after your second year playing for The Scouts?
+
 Levi: *coldly* That's none of your business.
+
 Erwin: *firmly* Levi, watch your tone.
 
 Levi remained unmoved, his icy exterior unyielding.
 The barrage of questions continued, each one probing deeper into Levi's psyche.
 
 Reporter 3: Levi, do you think your teammates are to blame for the loss? Even after the defeat, you were graded as the best player on the court.
+
 Levi: *angered* Tch! Your questions are stupid. Blaming teammates in a team game is childish. You should be fired for asking such a stupid question.
+
 Reporter 4: Levi, what about your personal life? Do you think that's affecting your play?
 
 And then, as if on cue, Levi snapped.
@@ -22,6 +26,7 @@ Levi: *exploding* You're all stupid! I was the best out of both teams today, and
 With his outburst, Levi stormed off, leaving behind a room full of stunned reporters and bewildered teammates.
 .
 After Levi stormed off, Erwin stepped forward to calm the angry reporters, his authoritative voice cutting through the tension like a knife.
+
 Erwin: I apologize for Levi's behaviour today. Please understand that emotions are running high after the loss. We will address any concerns internally, and I assure you that we remain committed to upholding the integrity of our club.
 
 Despite his efforts, the press conference ended on a sour note, leaving Erwin to ponder the potential fallout of Levi's outburst.
