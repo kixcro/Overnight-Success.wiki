@@ -489,3 +489,52 @@ Y/n: Sorry... It's the heat of the moment.
 You finish your meal and head back to your room once again. You will take a day off to think about what to do after your overnight success.
 
 ## PART 4
+**IN YOUR ROOM**
+
+As you sit at your desk with a laptop open, looking at the numbers that just keep growing more and more, you are trying to read every email and message you received overnight. You notice that Martin has been trying to reach you all morning. You decide to answer one of his calls.
+
+Martin: *angry* Where the hell are you? I need you at the studio. There are countless contracts you need to sign. Get your ass here.
+
+Y/n: Sorry, boss, I am not coming in today.
+
+Martin: *yelling* WHAT? WHAT DO YOU MEAN YOU ARE NOT COMING?
+
+Y/n: I need a day off.
+
+Martin: *yelling* I WILL GIVE YOU A DAY OFF, HECK, I WILL GIVE YOU 10 YEARS OFF. YOU ARE FIRED!
+
+Y/n: Thanks, boss. Now, you don't even have the right to my story. You couldn't make this day any better.
+
+You hear frustration in Martin's voice as he tries to apologize for his hasty decision.
+
+Y/n: No need to apologize. Thanks for being an asshole these last 2 years. Bye, Martin. Good luck to you and your television.
+
+You hang up the call and block his number.
+
+Y/n: (Just yesterday, I was terrified by those words, but now... I feel free. My story and skills have granted me an opportunity to change and start over. I better call the girls.)
+
+You start a group call with your friends.
+
+Y/n: over the group call Girls-
+
+Sasha: yelling LOOK WHO HAS FINALLY DECIDED TO CALL HER FRIENDS! Congrats, girl. God, I am so happy for you.
+
+Annie: Good job. We've told you many times that you've got it in yourself.
+
+Christa: Girl, you had a one-on-one interview with the best youth basketball player of the year and you didn't tell us. How is he? Is he as hot in real life as he is on television?
+
+Ymir: Christa!
+
+Christa: What? I'm just curious.
+
+Y/n: Calm down, all of you. I can't hear well when you all scream and talk at the same time. Do you want to come to my house so we can hang out?
+
+Mikasa: Aren't you at work?
+
+Y/n: Martin fired me because I didn't come in today.
+
+Sasha: Who cares about him? He's an asshole anyway. GIRL, I'M COMING RIGHT NOW!
+
+Everybody: We are coming!
+
+Y/n: Thanks, guys.
