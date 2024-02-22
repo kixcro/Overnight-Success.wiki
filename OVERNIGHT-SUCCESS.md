@@ -515,9 +515,9 @@ Y/n: (Just yesterday, I was terrified by those words, but now... I feel free. My
 
 You start a group call with your friends.
 
-Y/n: over the group call Girls-
+Y/n: *over the group call* Girls-
 
-Sasha: yelling LOOK WHO HAS FINALLY DECIDED TO CALL HER FRIENDS! Congrats, girl. God, I am so happy for you.
+Sasha: *yelling* LOOK WHO HAS FINALLY DECIDED TO CALL HER FRIENDS! Congrats, girl. God, I am so happy for you.
 
 Annie: Good job. We've told you many times that you've got it in yourself.
 
@@ -538,3 +538,5 @@ Sasha: Who cares about him? He's an asshole anyway. GIRL, I'M COMING RIGHT NOW!
 Everybody: We are coming!
 
 Y/n: Thanks, guys.
+
+You hung up the call.
