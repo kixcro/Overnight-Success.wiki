@@ -540,3 +540,44 @@ Everybody: We are coming!
 Y/n: Thanks, guys.
 
 You hung up the call.
+
+.
+.
+
+In about half an hour, there's a party in your house. Your grandmother just can't stop opening the door as your friends come in. There's a slight annoyance in her eyes, but she just laughs it off.
+
+They all come to your room one by one until they're all there: Mikasa, Annie, Sasha, Ymir, and Christa.
+
+Sasha: *excited* Soooooo.... will you finally start talking?
+
+You tell them the whole story from yesterday in detail.
+
+Christa: *shocked* I just can't believe it. Girl, it's your doing. All of it! You decided to get back into their HQ to get answers.
+
+Y/n: Well... I guess fate made him trip over me.
+
+Annie: I think he did it on purpose.
+
+Others: *shocked* What?!?
+
+Annie: He did call you charming after, right? I think he was struck by your prettiness and forgot where he was walking.
+
+Ymir: I would do that for Christa!
+
+Christa: Shush, Ymir. I know. *smirking*
+
+Sasha: Come on, girl, you can't tell me you didn't feel anything.
+
+Y/n: I guess my mind was not thinking about that. I mean, when you put it like that, yeah... He even cut off Erwin's question just to answer me.
+
+Annie: See?
+
+You and your friends talk for some more time until your phone rings.
+
+Y/n: Another unknown number... I'm sick of those... 'Ma always said that it's dangerous to answer phones to strangers...
+
+You prepare to hang up, but Annie takes the phone out of your hands.
+
+Y/n: *shocked* What the?
+
+Annie: *answers the phone* Hello?
