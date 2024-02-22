@@ -581,3 +581,111 @@ You prepare to hang up, but Annie takes the phone out of your hands.
 Y/n: *shocked* What the?
 
 Annie: *answers the phone* Hello?
+
+Woman: *over the phone* Hello, this is Petra, PR manager from The Scouts basketball club. Is this Y/n?
+
+Annie quickly hands you the phone.
+
+Annie: *whispering* It's Petra!
+
+Everyone's eyes light up as you take the phone and answer it.
+
+Y/n: *over the phone* Hi Petra, yeah, it's me. I guess my story is a hit. Thanks for giving me the opportunity for the interview.
+
+Petra: *over the phone* Well, we did that to give you an apology for Levi's rude behavior towards you. But you know, after you posted the story, we got many emails and calls regarding it. Everyone was shocked that Levi gave such straight answers that they thought the footage was faked, but we explained the situation. You know, after you left, Levi had another interview with Sarah Boseman. Do you know that name maybe? She is pretty famous in the sports journalist world. She came right after you, and Levi refused to have an interview with her after she asked her first question. He even shouted at her, saying how out of all the people who asked him questions yesterday, only you had decent questions. We tried to calm the situation, but after she heard your name, she left, like, instantly. I am calling to check on your safety. That woman looked mad.
+
+Y/n: I've known her since our colleague days. Her father is a very successful sports businessman, and he gave her a job right after she finished and did his best to push her to the top. She met me before your interview, but she never asked me what I was doing there. I guess her nose was too high up.
+
+After this comment, you hear a light chuckle coming from Petra.
+
+Y/n: I am fine. My boss fired me this morning after I told him I need a day off. So I am without a job now. My friends are with me, but thanks to that success, I hope I will find something. Thanks for caring. Tell that shorty genius that he changed my life probably.
+
+Petra: I am sorry to hear that you lost your job, but you know... I was calling for something else as well, if you are to listen?
+
+Y/n: Yeah, I am listening.
+
+Petra: After yesterday's fiasco after the press conference, the boss fired the social network executive. Since I am the PR manager, he was working underneath me, and he was fired because of his lack of reaction to yesterday's conference. The boss said that even bad credibility is good credibility if we can use it, and after he stumbled upon your article, he was shocked. He told me to find your number and offer you the job as a social network executive in The Scouts basketball club.
+
+Your eyes widen, and a surprised look crosses your face. Your friends see this and wait impatiently for you to tell them what is going on.
+
+Y/n: *shocked* M-me? He wants me? Your boss? Why?
+
+Petra: He was amazed by how much you created out of so little you had. He also mentioned that he likes your bold honesty, unlike all others who just write what they want. So after he talked to me, I said I have met you and that I will call you in the morning. So here we are. There is no need for you to answer straight away. I will give you until the end of this day, is that okay with you?
+
+Y/n: Yeah... I need to collect myself after everything you just said.
+
+Petra: Just give me a call if you are interested. If you don't call me until 7 in the evening, I will take it as a no. It was nice talking to you, take care!
+
+Y/n: You too, thanks!
+
+She hangs up, leaving you confused, shocked, and with five people in your room who want explanations.
+
+Sasha: Soooooo???? What was that about?? Who is Petra??? Did she offer you a job??? Where???
+
+Annie: Calm down, Sasha. Give her some air.
+
+Christa: Don't tell me that was someone from The Scouts...
+
+Y/n: It was Petra, The Scouts' PR manager. She offered me a job as a social network executive in the club.
+
+Sasha: *shocked and happy* Whaaaaaat? You are kidding!!! Girl, I am soooo happy for you. Accept it, do it. Do it, do it, do it-
+
+Annie: Sasha, contain yourself. Jesus... Y/n, what is your decision?
+
+Y/n: Oi, don't rush me. I don't know...
+
+Mikasa: You know, that story you wanted to release before, about his past, you have an opportunity to find out if it's true.
+
+Ymir: Yeah, you said you have a scoop of the century. You never told us about the story, but you did tell us you have it. You can tell us now?
+
+Y/n: No, it needs to be unbiased truth about him. If I were to tell you what I found, you would give me your opinions, and that would change the perspective of what I have found and potentially the story itself. Sorry, guys, but I can't tell you.
+
+Christa: That's fine! We won't get upset about it. But the decision... please? Mikasa, he is your cousin, right? Tell her!!!
+
+Mikasa: Girl, I never met him ever. The fact we share the same surname proves nothing... I don't know his parents or anyone else from his family. You might be related to him more than I am.
+
+Christa: Oh boy, if I was...
+
+Ymir: Christa!
+
+Christa: Sorry, Ymir, but he is sooo hot. You can't deny it, right?
+
+Ymir: Yeah, I can't, but please...
+
+Y/n: She gave me until 7 in the evening. I can make a decision by then...
+
+Annie: But how do you feel now?
+
+Y/n: I guess Mikasa is right, but then again... Social networking? That is not the same as what I was doing before or what I want to do. I would need to follow them everywhere and make up cute stories for the fans.
+
+Annie: True, but you would also be closer to him to uncover the truth. And you will get to see him playing every game live. I know you enjoy that.
+
+She smirks as your cheeks start turning bright pink.
+
+Y/n: *blushing* Well... Yeah... but...
+
+Annie: *still smirking* It is okay, we all find him very hot.
+
+Mikasa: Well... I don't. I have my eyes on one of his teammates.
+
+The girls shift the conversation towards Mikasa, who never exposed her feelings to anyone, and she just says it casually like it's nothing now.
+
+Sasha: Mikasa?!?!?
+
+She turns red and hides under the pillow.
+
+Annie: Oh no you don't!
+
+Annie comes closer and takes the pillow so that she is uncovered now, and her face is red like a tomato.
+
+Annie: *glaring* Speak.
+
+Christa: Damn, Annie, you know when to be scary.
+
+Mikasa: *blushing* That shooting guard on the team, Eren.
+
+Sasha: *shocked* Eren? Like Eren? You are right, Mikasa, he is also hot!
+
+Christa: All of them are. High, strong, fast...
+
+Christa starts fantasizing, and you all add on to your fantasies for some time.
