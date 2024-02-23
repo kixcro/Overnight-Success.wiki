@@ -488,9 +488,6 @@ Y/n: Sorry... It's the heat of the moment.
 
 You finish your meal and head back to your room once again. You will take a day off to think about what to do after your overnight success.
 
-## PART 4
-**IN YOUR ROOM**
-
 As you sit at your desk with a laptop open, looking at the numbers that just keep growing more and more, you are trying to read every email and message you received overnight. You notice that Martin has been trying to reach you all morning. You decide to answer one of his calls.
 
 Martin: *angry* Where the hell are you? I need you at the studio. There are countless contracts you need to sign. Get your ass here.
@@ -514,6 +511,11 @@ You hang up the call and block his number.
 Y/n: (Just yesterday, I was terrified by those words, but now... I feel free. My story and skills have granted me an opportunity to change and start over. I better call the girls.)
 
 You start a group call with your friends.
+
+Y/n: *over the group call* Girls-
+
+## PART 4
+**IN YOUR ROOM**
 
 Y/n: *over the group call* Girls-
 
@@ -741,6 +743,12 @@ Y/n: *chuckles* You only wanted to stay so that we can go to that place, am I ri
 Sasha: *laughing* Only partially. Can't say that it was the only reason, but I might have used the situation to go there.
 
 You both laugh, knowing how much Sasha likes to eat, and decide to go to the mall to try out the new pizza place. You say goodbye to your grandmother, who gives you a hug before leaving.
+
+Sasha: Can you drive us there? I came by bus.
+
+Y/n: Yeah, no problem.
+
+## PART 5
 
 Sasha: Can you drive us there? I came by bus.
 
