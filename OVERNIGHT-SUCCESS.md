@@ -689,3 +689,135 @@ Sasha: *shocked* Eren? Like Eren? You are right, Mikasa, he is also hot!
 Christa: All of them are. High, strong, fast...
 
 Christa starts fantasizing, and you all add on to your fantasies for some time.
+
+After about half an hour of talking, Annie gets a phone call.
+
+Annie: *over the phone* Yeah yeah, I am coming in half an hour.
+
+Y/n: Your boss?
+
+Annie: Yeah, she said that we have some unexpected case to solve, so I have to leave. Make sure to text me your decision. Bye, y'all.
+
+You escort Annie out of your house.
+
+*Annie works as a senior police officer in the city.*
+
+You return to your room.
+
+Mikasa: I will leave too. I have training in about 2 hours, and I need to do some things at home.
+
+*Mikasa is a professional swimmer. You met her during one of your interviews after she won the championship.*
+
+Ymir: Christa, let's go. I am taking you for some ice cream, and then I will drive you to work.
+
+*Christa works as a teacher in school, and Ymir works in a bank.*
+
+Y/n: Thanks for coming, everyone!
+
+Sasha: I will stay with you. I don't work today since I came from the night shift.
+
+*Sasha works at the front desk of a hotel.*
+
+Others: Bye Sasha! Bye Y/n! Don't forget to text us with your decision.
+
+You escort them out of your house and return to the room where Sasha decided to stay with you.
+
+Sasha: So, girl, what do you want to do today?
+
+Y/n: I think I've made my decision, Sasha.
+
+Sasha: *smirking* I know. You decided to give it a chance, right?
+
+Y/n: *sigh* Yeah... it was pretty predictable...
+
+Sasha: True, but still, it wasn't an easy decision to make. Like, the whole night changed your life, and that asshole firing you just helped you, ironically.
+
+Y/n: I better call Petra.
+
+Sasha: You can do that later. Let's get something to eat! Let's go to the mall; there's this new pizza place that opened last week, and I didn't have the chance to go!
+
+Y/n: *chuckles* You only wanted to stay so that we can go to that place, am I right?
+
+Sasha: *laughing* Only partially. Can't say that it was the only reason, but I might have used the situation to go there.
+
+You both laugh, knowing how much Sasha likes to eat, and decide to go to the mall to try out the new pizza place. You say goodbye to your grandmother, who gives you a hug before leaving.
+
+Sasha: Can you drive us there? I came by bus.
+
+Y/n: Yeah, no problem.
+
+The drive takes about 15 minutes, and it's now close to midday. You both exit the car, and Sasha persuades you to head straight to the pizza place.
+
+AT THE PIZZA PLACE
+
+You order a small pizza, and Sasha orders two large pizzas.
+
+Y/n: You never fail to disappoint with how much you can eat.
+
+Sasha: They better bring it in 10 minutes or less, or I will write an angry review.
+
+You laugh and look around the pizza place, admiring how nice it is.
+
+Soon, a server brings you your pizzas.
+
+Server: Here are your pizzas, madams.
+
+Y/n: Thank you!
+
+Sasha didn't reply. She just stared at the man, completely ignoring the food she just received, which is very unusual for her.
+
+Y/n: Sasha? You okay? He brought you your two pizzas.
+
+Server: Oh my, both pizzas are for her?
+
+Y/n: Yeah, she really likes to eat. Anyway, thank you, sir.
+
+Server: Enjoy your lunch!
+
+He left, and you notice how Sasha is tracing his movements as he gets lost in the kitchen.
+
+Y/n: You know... you could have made this less awkward....
+
+Sasha says nothing and takes a slice from her pizza. The moment it touches her mouth, you see a change in her behavior.
+
+Sasha: This is the best pizza I have ever tasted.
+
+Y/n: *chuckling* Is that so?
+
+She hastily eats both pizzas almost before you could have finished the small one you ordered.
+
+Y/n: I really don't understand where you can put all that food. You want to finish mine as well?
+
+She didn't give you a response. She took that last slice from your table and ate it like an animal.
+
+Soon, that server comes back, shocked at how fast you two finished those three pizzas.
+
+Server: I guess you liked them?
+
+Y/n: Yeah! Compliments for the chef.
+
+Server: Oh, I will take the compliments then. I cooked them; I am the chef-owner of this pizza place. Name's Niccolo. Usually, I have other servers delivering, but when I saw you ordered my special pizza, I had to deliver it personally. It is just what I do.
+
+He put a smile on his face, and Sasha is all over him.
+
+Sasha: This was the best pizza I ever had. Please, can I get one more?
+
+Y/n: Sasha, contain yourself. It has been enough; we will come some other day.
+
+Niccolo: I will pack you one small on the house, what do you say?
+
+Sasha starts blushing, and you immediately recognize what is going on.
+
+Y/n: You know what, make it a big one; I'll pay for all of them.
+
+Niccolo: Oh, I insist that this last one for your friend is on the house. Sorry for being rude, but I heard your name was Sasha?
+
+Sasha couldn't utter a single word and just kept blushing.
+
+Y/n: Yeah, her name is Sasha, and I'm Y/n. I guess we will come here more often if she liked the pizza that much. Thanks, Niccolo; it was a pleasure meeting you.
+
+Niccolo: Please, the pleasure was all mine. I have never seen a girl that can eat that much and compliment my food. You just made my day.
+
+He blushes as well, and you sense that chemistry in the air. Your face changes to a smirk as you look at Sasha, who seems out of her head.
+
+Y/n: Bring it when it's ready; I will pay for everything.
