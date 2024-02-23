@@ -829,3 +829,64 @@ Niccolo: Please, the pleasure was all mine. I have never seen a girl that can ea
 He blushes as well, and you sense that chemistry in the air. Your face changes to a smirk as you look at Sasha, who seems out of her head.
 
 Y/n: Bring it when it's ready; I will pay for everything.
+
+He leaves for the kitchen once more, Sasha tracing his movements.
+
+Y/n: Sooooo.... what was that all about?
+
+Sasha: Y/n! I think I'm in love.
+
+Y/n: *laughing* With whom? Him or pizza?
+
+Sasha: Imagine... us living together, and I have all of his pizzas for me.
+
+She starts blushing more and more, and you can't help but laugh at her.
+
+Y/n: Slow down, Juliet...
+
+Sasha: Thank god my hotel is only 10 minutes from here... I know where I am getting my lunches from now on...
+
+You see how she lost it, completely falling in love with the place, Niccolo, and his pizzas.
+
+.
+.
+
+He brings the pizza packed and ready to go, and you go to pay for everything.
+
+Y/n: *chuckling* I think you found yourself a customer that will keep your place open no matter what.
+
+Niccolo: *blushing* Thank you for coming. Please come again.
+
+He gives you the change, and you leave with Sasha.
+
+Sasha: I'll take a bus home, Y/n.
+
+Y/n: No no no, I am driving you. It is only 10 minutes, and I have nothing better to do anyway.
+
+You drive her home and then come back to your house.
+
+.
+
+**YOUR HOUSE**
+
+When you enter your house, Maria is eating.
+
+Maria: Oh... Sorry, there's food there if you want to eat.
+
+Y/n: It's okay 'ma, Sasha and I ate at some new pizza place.
+
+You tell her the whole story, and she can't help but laugh at Sasha's silly behavior.
+
+Maria: Oh love... I can tell you now, it is the best feeling in the world. I hope that one day you will find some charming prince who will make your life a fairy tale.
+
+Y/n: I hope that too 'ma! Anyway, I got a call from The Scouts basketball club...
+
+You tell her that, and she is shocked at how fast everything is moving. Being an older woman, she remembers a time when everything was much slower and different, so this pace is hard for her to keep up with.
+
+Maria: I will always be here for you, Y/n, no matter the decision you make. I know that you will make the best decision because you are smart and young, but know that if you need my advice, I will always be here to give it to you.
+
+Y/n: Thanks 'ma! *excited* Anyway, I will go to my room to make the phone call then. Can we have dinner a bit later? Maybe I will go out with the girls again. I feel like this is a big decision, and I need them.
+
+Maria: Sure, sweety, just let me know.
+
+You go to your room and dial Petra's number.
