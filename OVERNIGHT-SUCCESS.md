@@ -890,3 +890,25 @@ Y/n: Thanks 'ma! *excited* Anyway, I will go to my room to make the phone call t
 Maria: Sure, sweety, just let me know.
 
 You go to your room and dial Petra's number.
+
+Petra: *over the phone* Hello?
+
+Y/n: *over the phone* Hi Petra, it's Y/n.
+
+Petra: Hi Y/n! I guess you've made your decision?
+
+Y/n: Yeah. I accept the job offer at The Scouts basketball club!
+
+Petra: *happy* Woho! Thanks for making it easy for me. I will send you all instructions via email, but if you could, please visit the HQ today so that we can have another chat and so that you can meet the boss. If you can make it, come by 4, because we are leaving at that time.
+
+Y/n: I will see if I can make it, it's about an hour away from my house and it's almost 1 now.
+
+Petra: If you don't make it today, come tomorrow at 8, and we will do the onboarding and stuff.
+
+Y/n: Sure, thanks Petra. Looking forward to seeing you!
+
+Petra: I will inform the team. Thank you Y/n. I think you will be a very good addition to our staff. Bye!
+
+Y/n: Bye!
+
+She hangs up the call.
