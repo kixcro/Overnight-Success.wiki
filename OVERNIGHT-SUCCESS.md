@@ -756,7 +756,7 @@ Y/n: Yeah, no problem.
 
 The drive takes about 15 minutes, and it's now close to midday. You both exit the car, and Sasha persuades you to head straight to the pizza place.
 
-AT THE PIZZA PLACE
+**AT THE PIZZA PLACE**
 
 You order a small pizza, and Sasha orders two large pizzas.
 
