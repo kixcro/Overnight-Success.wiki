@@ -889,7 +889,9 @@ Y/n: Thanks 'ma! *excited* Anyway, I will go to my room to make the phone call t
 
 Maria: Sure, sweety, just let me know.
 
-You go to your room and dial Petra's number.
+**IN YOUR ROOM**
+
+You dial Petra's number.
 
 Petra: *over the phone* Hello?
 
@@ -912,3 +914,30 @@ Petra: I will inform the team. Thank you Y/n. I think you will be a very good ad
 Y/n: Bye!
 
 She hangs up the call.
+
+.
+
+After a few minutes, you text your friends in the group chat.
+
+Y/n: *via text* I did it.
+
+At first, nobody answers since most of them are at work, but soon your phone receives a notification.
+
+Sasha: *via text* YOU GO GIRL!
+
+You chuckle and glance at the clock, which reads 1:15.
+
+Y/n: (I should head to the HQ. I have nothing better to do anyway, and it would make a good impression.)
+
+You dress elegantly, gather your belongings, and bid farewell to your grandmother, explaining that they requested your presence. She gives you a hug, and you hop into the car, embarking on the hour-long journey.
+
+**IN THE CAR**
+
+Y/n: (So I guess this will be my daily routine, huh? It doesn't feel much different since my previous job was also an hour away, but still... everything changed overnight... I better put on some music to pass the time.)
+
+You turn on the radio and cue up your favorite playlist. Singing along, the drive feels shorter than expected.
+
+.
+.
+
+Arriving at the HQ, you exit the car and head inside.
