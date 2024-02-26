@@ -982,4 +982,4 @@ Petra: Welcome to your office!
 
 Your office sits in the middle of the hallway. To the left are doors leading to Petra's office, and to the right are the offices of other PR-related workers. Further down the hall is an ambulance with a recovery room. As soon as you enter your office, you hear footsteps in the hallway. Both of you turn around to see what's happening and are greeted by a friendly and rather loud female voice.
 
-Woman: *excitedly and loudly* Oh my goodness, it's you! As a new colleague! Woaah! I'm absolutely thrilled to meet you! How did you do it? How did you get him to talk?
+Woman: *excited and loud* Oh my goodness, it's you! As a new colleague? Woaah! I'm absolutely thrilled to meet you! How did you do it? How did you get him to talk?
