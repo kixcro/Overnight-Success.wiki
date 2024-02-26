@@ -941,3 +941,45 @@ You turn on the radio and cue up your favorite playlist. Singing along, the driv
 .
 
 Arriving at the HQ, you exit the car and head inside.
+
+**IN THE SCOUTS HQ**
+
+The doorman stops you as you enter.
+
+Doorman: State your name and business.
+
+Y/n: My name is Y/n L/n. I'm here for a meeting with Petra.
+
+Doorman: I'll inform her.
+
+The doorman places a call to Petra, and within a few minutes, she arrives.
+
+Petra: Welcome, Y/n. I knew you'd make it today. Please, follow me.
+
+She leads you to the top floor, where you spot an office door with the name "Evan Brams - Director." Realizing he's your new boss, you read the nameplate. Upon entering, you see a man in his late 50s typing at his desk.
+
+Petra: Mister Brams, this is--
+
+Evan: Y/n! Pleasure to meet you. I'm Evan Brams, the director of The Scouts basketball club, and your new boss. Your interview with Levi impressed me. Not many get him to open up. I see potential in your writing. Enough about that, though. Welcome to the club. If you need anything, please don't ask me. I have enough of my work to do.
+
+He chuckles after that commend and you feel how he emits positive energy, a stark contrast to your previous experiences.
+
+Y/n: Thank you, Mr. Brams.
+
+Evan: Now, off you go! Good luck.
+
+You two exit his office.
+
+Petra: I'll take you to meet the team. They're in the middle of training, but it should wrap up in about 10-15 minutes. In the meantime, I'll show you to your office and around the building.
+
+Y/n: Mr. Brams seems like a kind man.
+
+Petra: He is, but he can be tough if he feels someone isn't taking their job seriously or underestimates him. Anyway, as you saw, there are five floors in the building. The boss's office is on the top floor, and most administrative offices are here. The ground floor houses the conference room, gyms, and a sports hall for training and matches. Our offices are on the first floor, along with the ambulance and recovery room. The players' residences are on the third and fourth floors, though they're not obligated to live here. The first team usually does. The second floor has various miscellaneous rooms, including a kitchen and dining area.
+
+She takes you on a tour of the building to familiarize yourself with its layout, and you end up at your new office.
+
+Petra: Welcome to your office!
+
+Your office sits in the middle of the hallway. To the left are doors leading to Petra's office, and to the right are the offices of other PR-related workers. Further down the hall is an ambulance with a recovery room. As soon as you enter your office, you hear footsteps in the hallway. Both of you turn around to see what's happening and are greeted by a friendly and rather loud female voice.
+
+Woman: *excitedly and loudly* Oh my goodness, it's you! As a new colleague! Woaah! I'm absolutely thrilled to meet you! How did you do it? How did you get him to talk?
