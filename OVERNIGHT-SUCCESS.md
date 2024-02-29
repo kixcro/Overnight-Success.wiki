@@ -986,7 +986,7 @@ Woman: *excited and loud* Oh my goodness, it's you! As a new colleague? Woaah! I
 
 ## PART 6
 
-Woman: *excited and loud* Oh my goodness, it's you! As a new colleague? Wow! I'm absolutely thrilled to meet you! How did you do it? How did you get him to talk?
+Woman: *excited and loud* Oh my goodness, it's you! As a new colleague? Woaah! I'm absolutely thrilled to meet you! How did you do it? How did you get him to talk?
 
 Petra: Hange, for the love of God... *turning to you* Y/n, this is Hange, she is the team's doctor.
 
