@@ -984,7 +984,7 @@ Your office sits in the middle of the hallway. To the left are doors leading to 
 
 Woman: *excited and loud* Oh my goodness, it's you! As a new colleague? Woaah! I'm absolutely thrilled to meet you! How did you do it? How did you get him to talk?
 
-## Part 6
+## PART 6
 
 Woman: *excited and loud* Oh my goodness, it's you! As a new colleague? Wow! I'm absolutely thrilled to meet you! How did you do it? How did you get him to talk?
 
