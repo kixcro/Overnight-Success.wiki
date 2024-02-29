@@ -983,3 +983,38 @@ Petra: Welcome to your office!
 Your office sits in the middle of the hallway. To the left are doors leading to Petra's office, and to the right are the offices of other PR-related workers. Further down the hall is an ambulance with a recovery room. As soon as you enter your office, you hear footsteps in the hallway. Both of you turn around to see what's happening and are greeted by a friendly and rather loud female voice.
 
 Woman: *excited and loud* Oh my goodness, it's you! As a new colleague? Woaah! I'm absolutely thrilled to meet you! How did you do it? How did you get him to talk?
+
+## Part 6
+
+Woman: *excited and loud* Oh my goodness, it's you! As a new colleague? Wow! I'm absolutely thrilled to meet you! How did you do it? How did you get him to talk?
+
+Petra: Hange, for the love of God... *turning to you* Y/n, this is Hange, she is the team's doctor.
+
+Y/n: Nice to m-
+
+Hange: *still excited* How did you do it?
+
+Y/n: (She is crazy... and she is their doctor?) How did I do what?
+
+Hange: Get him to talk, of course. *turning away from you* MOBLIT! GET YOUR ASS OVER HERE!
+
+Petra: *covering ears* Hange, please, don't scream in the halls...
+
+Hange: What, I am calling my assistant because we need to find out how Y/n got Levi to talk.
+
+Y/n: (Crazy, one hundred percent...) Erm... Hange, I don't know. He talked all by himself; I didn't do anything.
+
+Hange: *raising an eyebrow* Is that so? *screaming* MOBLIT! DON'T COME! I'VE LEARNED EVERYTHING!
+
+Petra: *covering ears* Oh, for the love of God...
+
+Hange: *smirking* I know what you did, Y/n.
+
+You are confused, but Petra saves you from further interrogation by checking the clock.
+
+Petra: Y/n, let's go. They finished their training.
+
+Hange: I will come with you. Miche needs his treatment anyway...
+
+You three head to the elevator and descend to the ground floor, walking towards the sports hall.
+
