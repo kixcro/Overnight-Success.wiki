@@ -1019,6 +1019,7 @@ Hange: I will come with you. Miche needs his treatment anyway...
 You three head to the elevator and descend to the ground floor, walking towards the sports hall.
 
 **IN THE SPORTS HALL**
+
 As you step into the basketball court, Petra gestures for you to take a seat in the stands, joining her and Hange. The team is still playing, but it seems they'll wrap up soon.
 
 You observe their game while Hange watches you, her gaze unwavering.
