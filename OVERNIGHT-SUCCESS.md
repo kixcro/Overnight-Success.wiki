@@ -1018,3 +1018,27 @@ Hange: I will come with you. Miche needs his treatment anyway...
 
 You three head to the elevator and descend to the ground floor, walking towards the sports hall.
 
+**IN THE SPORTS HALL**
+As you step into the basketball court, Petra gestures for you to take a seat in the stands, joining her and Hange. The team is still playing, but it seems they'll wrap up soon.
+
+You observe their game while Hange watches you, her gaze unwavering.
+
+Y/n: *glancing at Hange* Do I have something on me?
+
+Hange: No.
+
+Y/n: Then why are you staring?
+
+Hange: Research.
+
+Y/n: (Mental, that what she is...) *turning back to the court.* (Annie was right... Watching him play is captivating. His fine body is enough to drive me insane... but no... I know your secret you fraud, and I will expose it, sooner or later...)
+
+Minutes pass, and Erwin blows the final whistle. The players gather as he imparts last-minute instructions. Then they disperse, and Petra addresses them from the stands.
+
+Petra: *yelling* Attention, team! We have a new social network executive!
+
+They turn toward her, and she points to you.
+
+Petra: Meet Y/n! Familiarize yourselves, as you know the importance of social media. Please, extend a warm welcome and offer support as needed.
+
+The team waves, except Levi, who rolls his eyes and exits swiftly. Soon after, they all head to the nearby shower room, leaving only Erwin and his main assistant, second coach Armin.
